@@ -6,13 +6,13 @@
         "build": "tsc"
     },
     "dependencies": {
-        "@hono/node-server": "^1.14.1",
+        "@hono/node-server": "^1.19.13",
         "@repo/common": "*",
         "debug": "^4.4.0",
         "diff": "^8.0.3",
         "glob": "^13.0.3",
-        "hono": "^4.7.6",
-        "lodash-es": "^4.17.21",
+        "hono": "^4.12.12",
+        "lodash-es": "^4.18.1",
         "lru-cache": "^11.1.0",
         "sharp": "^0.34.1",
         "shell-quote": "^1.8.2",
